@@ -50,7 +50,7 @@ func AllInterface() map[string]reflect.Type {
 }
 
 // AllFields returns all fields in `kind`,
-// this will return an error of `kind` is not a known concrete type
+// this will return an error if `kind` is not a known concrete type
 func AllFields(kind string) ([]reflect.StructField, error) {
 	return known.allFields(kind)
 }
